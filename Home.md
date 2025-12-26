@@ -6,6 +6,9 @@ Electrics-App es una solución **Open Source** diseñada para ingenieros e insta
 
 <div align="center"> <img src="https://img.shields.io/badge/Versión-1.0.0--beta-135BEC?style=for-the-badge" alt="Version"> <img src="https://img.shields.io/badge/Offline--First-Listo-4CAF50?style=for-the-badge" alt="Offline First"> </div>
 
+> [!WARNING] 
+> La Wiki está recien empezando a ser construida
+
 ## 🧭 Mapa de Navegación
 
 He organizado esta documentación en pilares fundamentales para que encuentres lo que necesitas rápidamente. Consultalo a tu derecha ->
